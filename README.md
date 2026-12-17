@@ -1,1 +1,1 @@
-This is a hack where I store Krillion's answer-popularity.json manually, with the answer's 100-pointer marked with *** (in answers.txt), very sophisticated. The forked repo is not recording the answer's category assignments correctly any more.
+This is a hack where I store Krillion's answer-popularity.json manually, beginning 26-12-14, with the answer's 100-pointer marked with *** (in answers.txt), very sophisticated. The forked repo is not recording the answer's category assignments correctly any more.
